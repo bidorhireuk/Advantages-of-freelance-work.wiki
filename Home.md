@@ -8,4 +8,4 @@ How Do You Get The Occupation? Bidding is when someone searching for freelance j
 
 Can Anyone Be A Freelancer? everyone may do freelance work if they are willing to put in the effort and time, everybody has a set of skills which gives them a distinctive capability to do a particular type of job spectacularly. It is not uncommon to discover some in the freelancer globe with advanced degrees in a wide range of issues - and it also is not uncommon to find these with no level working alongside them.
 
-Visit us online & Register Today.
+Visit us online & [Register](https://www.bidorhire.com/wp-login.php?action=register) Today.
